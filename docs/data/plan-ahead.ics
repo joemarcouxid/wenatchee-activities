@@ -7,7 +7,7 @@ X-WR-TIMEZONE:America/Los_Angeles
 REFRESH-INTERVAL;VALUE=DURATION:PT24H
 BEGIN:VEVENT
 UID:8931c5be7d28@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20261212
 DTEND;VALUE=DATE:20270321
 SUMMARY:Spokane Chiefs at Wenatchee Wild
@@ -21,58 +21,28 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:7aae8442def3@wenatchee-activities
-DTSTAMP:20261221T211317Z
-DTSTART:20261221T200000Z
-DTEND:20261221T230000Z
-SUMMARY:Photos with Santa
-LOCATION:Front Street Park and Gazebo\, Leavenworth
-DESCRIPTION:Get your photo with Santa when he arrives downtown at noon or in the beautifully decorated Leavenworth Festhalle where there are free crafts for kids\, hot cocoa for sale\, and a place to warm up and use the restroom. Every day from November 27 through December 24: Photos with Santa: Every Day of the…\nhttps://leavenworth.org/christmastown
+UID:41addfebc5a0@wenatchee-activities
+DTSTAMP:20261222T193051Z
+DTSTART:20261222T190000Z
+DTEND:20261223T010000Z
+SUMMARY:Live Holiday Music @ the Gazebo
+LOCATION:Front Street Park Gazebo\, Leavenworth
+DESCRIPTION:Enjoy a wide range of holiday music at the Gazebo featuring professional musicians\, school choirs\, school bands\, handbell choirs\, the 133rd National Guard Band\, and more! Every weekend from November 29-December 20: Fridays: 4:00 PM – 8:00 PM Saturdays: 11:00 AM – 6:00 PM Sundays: 11:00 AM – 6:00 PM…\nhttps://leavenworth.org/christmastown
 URL:https://leavenworth.org/christmastown
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:Get tickets: Photos with Santa
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:f8ed0501652e@wenatchee-activities
-DTSTAMP:20261221T211317Z
-DTSTART:20261222T010000Z
-DTEND:20261222T050000Z
-SUMMARY:Solstice Star Watchers
-LOCATION:Red Barn at Wenatchee River Institute\, Leavenworth
-DESCRIPTION:35 Join Wenatchee River Institute Educators for a peek inside our Planetarium! On the longest night of the year\, soar through space\, examine constellations\, watch a lunar eclipse\, and more from inside our inflatable Planetarium. There will also be an outside activity. If skies are clear\, we will take…\nhttps://wenatcheeriverinstitute.org/event-calendar.html/event/2026/12/21/solstice-star-watchers/584740
-URL:https://wenatcheeriverinstitute.org/event-calendar.html/event/2026/12/21/solstice-star-watchers/584740
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Solstice Star Watchers
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:5e97a36afe2a@wenatchee-activities
-DTSTAMP:20261221T211317Z
-DTSTART;VALUE=DATE:20261222
-DTEND;VALUE=DATE:20261223
-SUMMARY:PAC movie 6:30pm
-LOCATION:Numerica Performing Arts Center\, Wenatchee
-DESCRIPTION:https://allevents.in/wenatchee/pac-movie-6-30pm/200031329480906
-URL:https://allevents.in/wenatchee/pac-movie-6-30pm/200031329480906
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: PAC movie 6:30pm
+DESCRIPTION:Get tickets: Live Holiday Music @ the Gazebo
 TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:711978d10644@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20261222T200000Z
-DTEND:20261222T230000Z
+DTEND:20261222T210000Z
 SUMMARY:Photos with Santa
 LOCATION:Front Street Park and Gazebo\, Leavenworth
-DESCRIPTION:Get your photo with Santa when he arrives downtown at noon or in the beautifully decorated Leavenworth Festhalle where there are free crafts for kids\, hot cocoa for sale\, and a place to warm up and use the restroom. Every day from November 27 through December 24: Photos with Santa: Every Day of the…\nhttps://leavenworth.org/christmastown
+DESCRIPTION:No Charge Get your photo with Santa when he arrives downtown at noon or in the beautifully decorated Leavenworth Festhalle where there are free crafts for kids\, hot cocoa for sale\, and a place to warm up and use the restroom. Every day from November 27 through December 24: Photos with Santa: Every Day of the…\nhttps://leavenworth.org/christmastown
 URL:https://leavenworth.org/christmastown
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -82,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d4e4ffd918ad@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20261223T010000Z
 DTEND:20261223T023000Z
 SUMMARY:Christmas Spectactular with Manuela Horn and her Slay-belles!
@@ -97,7 +67,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8fd986fb5dbd@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
 SUMMARY:Holiday Cookie Decorating @ The Cove
@@ -111,13 +81,28 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:f47e00698ce0@wenatchee-activities
+DTSTAMP:20261222T193051Z
+DTSTART:20261223T190000Z
+DTEND:20261224T010000Z
+SUMMARY:Live Holiday Music @ the Gazebo
+LOCATION:Front Street Park Gazebo\, Leavenworth
+DESCRIPTION:Enjoy a wide range of holiday music at the Gazebo featuring professional musicians\, school choirs\, school bands\, handbell choirs\, the 133rd National Guard Band\, and more! Every weekend from November 29-December 20: Fridays: 4:00 PM – 8:00 PM Saturdays: 11:00 AM – 6:00 PM Sundays: 11:00 AM – 6:00 PM…\nhttps://leavenworth.org/christmastown
+URL:https://leavenworth.org/christmastown
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get tickets: Live Holiday Music @ the Gazebo
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ad58f2b77d10@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20261223T200000Z
 DTEND:20261223T230000Z
 SUMMARY:Photos with Santa Mrs. Claus
-LOCATION:Front Street Park and Gazebo\, Leavenworth
-DESCRIPTION:Get your photo with Santa when he arrives downtown at noon or in the beautifully decorated Leavenworth Festhalle where there are free crafts for kids\, hot cocoa for sale\, and a place to warm up and use the restroom. Every day from November 27 through December 24: Photos with Santa: Every Day of the…\nhttps://leavenworth.org/christmastown
+LOCATION:Downtown Leavenworth and The Leavenworth Festhalle\, Leavenworth
+DESCRIPTION:No Charge Get your photo with Santa when he arrives downtown at noon or in the beautifully decorated Leavenworth Festhalle where there are free crafts for kids\, hot cocoa for sale\, and a place to warm up and use the restroom. Every day from November 27 through December 24: Photos with Santa: Every Day of the…\nhttps://leavenworth.org/christmastown
 URL:https://leavenworth.org/christmastown
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -126,8 +111,23 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:6dfcc4193fef@wenatchee-activities
+DTSTAMP:20261222T193051Z
+DTSTART:20261223T230000Z
+DTEND:20261224T000000Z
+SUMMARY:Olde Towne Singers
+LOCATION:Leavenworth Festhalle\, Leavenworth
+DESCRIPTION:Free Olde Towne Singers is an a cappella\, Victorian style vocal quintet consisting of all members of the Wenger family. Mother\, Jeanne Wenger\, and youngest daughter\, Analiese Wenger sing soprano\; eldest daughter\, Lauren Cochenour\, sings alto\; father\, Steve Wenger\, sings tenor\; and singing bass is son\,…\nhttps://leavenworth.org/event/olde-towne-singers/2026-12-23/
+URL:https://leavenworth.org/event/olde-towne-singers/2026-12-23/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get tickets: Olde Towne Singers
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:ab964a55d213@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20261224T030000Z
 DTEND:20261224T070000Z
 SUMMARY:The Sweater Social: A Place to Mingle
@@ -141,13 +141,43 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:8de35b42f093@wenatchee-activities
+DTSTAMP:20261222T193051Z
+DTSTART:20261224T190000Z
+DTEND:20261224T230000Z
+SUMMARY:Live Holiday Music @ the Gazebo
+LOCATION:Front Street Park Gazebo\, Leavenworth
+DESCRIPTION:Enjoy a wide range of holiday music at the Gazebo featuring professional musicians\, school choirs\, school bands\, handbell choirs\, the 133rd National Guard Band\, and more! Every weekend from November 29-December 20: Fridays: 4:00 PM – 8:00 PM Saturdays: 11:00 AM – 6:00 PM Sundays: 11:00 AM – 6:00 PM…\nhttps://leavenworth.org/christmastown
+URL:https://leavenworth.org/christmastown
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get tickets: Live Holiday Music @ the Gazebo
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fa674dfec6a5@wenatchee-activities
+DTSTAMP:20261222T193051Z
+DTSTART:20261224T200000Z
+DTEND:20261224T210000Z
+SUMMARY:Olde Towne Singers
+LOCATION:Leavenworth Festhalle\, Leavenworth
+DESCRIPTION:Free Olde Towne Singers is an a cappella\, Victorian style vocal quintet consisting of all members of the Wenger family. Mother\, Jeanne Wenger\, and youngest daughter\, Analiese Wenger sing soprano\; eldest daughter\, Lauren Cochenour\, sings alto\; father\, Steve Wenger\, sings tenor\; and singing bass is son\,…\nhttps://leavenworth.org/event/olde-towne-singers-2/
+URL:https://leavenworth.org/event/olde-towne-singers-2/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Get tickets: Olde Towne Singers
+TRIGGER:-P21D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:0e2361565b77@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20261224T200000Z
 DTEND:20261224T230000Z
 SUMMARY:Photos with Santa Mrs. Claus
-LOCATION:Front Street Park and Gazebo\, Leavenworth
-DESCRIPTION:Get your photo with Santa when he arrives downtown at noon or in the beautifully decorated Leavenworth Festhalle where there are free crafts for kids\, hot cocoa for sale\, and a place to warm up and use the restroom. Every day from November 27 through December 24: Photos with Santa: Every Day of the…\nhttps://leavenworth.org/christmastown
+LOCATION:Downtown Leavenworth and The Leavenworth Festhalle\, Leavenworth
+DESCRIPTION:No Charge Get your photo with Santa when he arrives downtown at noon or in the beautifully decorated Leavenworth Festhalle where there are free crafts for kids\, hot cocoa for sale\, and a place to warm up and use the restroom. Every day from November 27 through December 24: Photos with Santa: Every Day of the…\nhttps://leavenworth.org/christmastown
 URL:https://leavenworth.org/christmastown
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -156,23 +186,8 @@ TRIGGER:-P21D
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:bdcdb460ca97@wenatchee-activities
-DTSTAMP:20261221T211317Z
-DTSTART:20261224T210000Z
-DTEND:20261224T230000Z
-SUMMARY:Photos with Santa Downtown
-LOCATION:Leavenworth Festhalle\, Leavenworth
-DESCRIPTION:Photos with Santa downtown near the Gazebo in Front Street Park. No charge! Just bring your camera\, and we will have an elf ready to take the photo!\nhttps://leavenworth.org/christmastown
-URL:https://leavenworth.org/christmastown
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Get tickets: Photos with Santa Downtown
-TRIGGER:-P21D
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:68857913c80b@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270328
 SUMMARY:Everett Silvertips at Wenatchee Wild at Town Toyota Center
@@ -187,13 +202,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:76349ecba8c6@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:New Years Eve
 LOCATION:Elks Lodge\, Quincy
-DESCRIPTION:See Cindy or contact Elk's for tickets.\nhttps://allevents.in/quincy/new-years-eve/200031052121233
-URL:https://allevents.in/quincy/new-years-eve/200031052121233
+DESCRIPTION:Tickets at the door! Reserve a table of 8 by paying in advance at the Elk's Lodge or contact Cindy at 242-8896 for tickets.\nhttps://allevents.in/quincy/new-years-eve/200031352893031
+URL:https://allevents.in/quincy/new-years-eve/200031352893031
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Get tickets: New Years Eve
@@ -202,7 +217,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:60dab7e292f0@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270102
 SUMMARY:Rockin' New Years: Whisky Trail at Wenatchee Convention Center
@@ -217,7 +232,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6e51eea0d93a@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270328
 SUMMARY:Wenatchee Wild vs. Everett Silvertips
@@ -232,7 +247,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7d2d58cc6851@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20261231
 DTEND;VALUE=DATE:20270101
 SUMMARY:🎉🎈NYE at Krazy Town🎈🎉
@@ -247,7 +262,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5d7e8ee566ac@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270101T030000Z
 DTEND:20270101T050000Z
 SUMMARY:New Year's Eve Dance feat. Wenatchee Big Band
@@ -262,7 +277,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:756dc43924b5@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270101T043000Z
 DTEND:20270101T090000Z
 SUMMARY:NYE PAJAMA JAM DANCE PARTY- Live DJs
@@ -277,7 +292,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9b215159c36e@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270101T063000Z
 DTEND:20270101T090000Z
 SUMMARY:NYE Soirée
@@ -292,7 +307,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f0097e5e658e@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:FITNESS DANCE PARTY AT THE LAKE CHELAN COMMUNITY CENTER
@@ -307,7 +322,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5d9d08bf8f98@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270201
 SUMMARY:Village of Lights: Winter Karneval
@@ -322,7 +337,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8cce6cae62f0@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270320
 SUMMARY:Portland Winterhawks at Wenatchee Wild
@@ -337,7 +352,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:08cc9b5c48bf@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270320
 SUMMARY:Wenatchee Wild vs. Portland Winterhawks
@@ -352,7 +367,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:28afef494d23@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270102T210000Z
 DTEND:20270103T020000Z
 SUMMARY:Día de los Reyes Celebration
@@ -367,7 +382,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:9911d4a138ee@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270107
 SUMMARY:Edmonton Oil Kings at Wenatchee Wild at Town Toyota Center
@@ -382,7 +397,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:796da5c5420c@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270108T020000Z
 DTEND:20270108T060000Z
 SUMMARY:Banff Centre Mountain Film Festival World Tour
@@ -397,7 +412,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c7b6f3215460@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270108T030000Z
 DTEND:20270108T050000Z
 SUMMARY:Singer Songwriter Storyteller: January
@@ -412,7 +427,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6bad4998f002@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270108
 DTEND;VALUE=DATE:20270109
 SUMMARY:Florachord @ Wenatchee Performing Arts Center
@@ -427,7 +442,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:95b91f6230d7@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270109T220000Z
 DTEND:20270109T233000Z
 SUMMARY:Into the Wild: A Family Storybook Adventure
@@ -442,7 +457,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ee782a4abcb9@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270115T030000Z
 DTEND:20270115T030000Z
 SUMMARY:Julian Brave NoiseCat: Coyote Rivers Tour
@@ -457,7 +472,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:6cb80a08448b@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:Dancing with the Wenatchee Stars
@@ -472,7 +487,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:e02c86f4b7df@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270118
 SUMMARY:Wenatchee Wild vs. Seattle Thunderbirds
@@ -487,7 +502,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:87cb3ff3edb9@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270117T000000Z
 DTEND:20270117T010000Z
 SUMMARY:Henry 'Oz The German Magician
@@ -502,7 +517,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0c02aa88683d@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270119
 DTEND;VALUE=DATE:20270122
 SUMMARY:NCW Tree Fruit Days Lunch 2027 (Sponsored)
@@ -517,7 +532,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:455c4c8010e4@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:Joel Gibson Jr. @ Lake Chelan Winterfest - Full Band
@@ -532,7 +547,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:700769aa1fa7@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Joel Gibson Jr. @ Lake Chelan Winterfest - Solo Acoustic
@@ -547,7 +562,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c15731f21be4@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:Rotary Night Out Hockey Game
@@ -562,7 +577,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:442db838c603@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270123T180000Z
 DTEND:20270123T220000Z
 SUMMARY:The Met Opera: La Fanciulla del West – Puccini
@@ -577,7 +592,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:2b377bef4897@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:Ailey II at Numerica Performing Arts Center
@@ -592,7 +607,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:28b377f40d56@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270128
 DTEND;VALUE=DATE:20270129
 SUMMARY:Patrick Warburton
@@ -607,7 +622,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ea39802135ff@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270201
 DTEND;VALUE=DATE:20270301
 SUMMARY:Village of Lights: Love from Leavenworth
@@ -622,7 +637,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:64ab8ca8214f@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270205T030000Z
 DTEND:20270205T053000Z
 SUMMARY:Singer Songwriter Storyteller: February
@@ -637,7 +652,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4bbd34454535@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270206
 DTEND;VALUE=DATE:20270207
 SUMMARY:NCW Bridal Premierè 2027
@@ -652,7 +667,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:57876e37f9b3@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270210
 DTEND;VALUE=DATE:20270211
 SUMMARY:Paint The Ice - Wenatchee Wild
@@ -667,7 +682,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7ea0c279c352@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270214T030000Z
 DTEND:20270214T053000Z
 SUMMARY:Seraph Brass @ ICCA
@@ -682,7 +697,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c161dae55c8d@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270218T033000Z
 DTEND:20270218T053000Z
 SUMMARY:The Mardi Gras Mambo @ Numerica Performing Arts Center
@@ -697,7 +712,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d963f63c51ae@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270220
 DTEND;VALUE=DATE:20270221
 SUMMARY:Hell's Belles - Tribute to AC/DC
@@ -712,7 +727,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:8973a1e7901f@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270228T030000Z
 DTEND:20270228T050000Z
 SUMMARY:Full Moon & Empty Arms - Numerica PAC
@@ -727,7 +742,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:c5f5cdcfa986@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270305T030000Z
 DTEND:20270305T053000Z
 SUMMARY:Singer Songwriter Storyteller: March
@@ -742,7 +757,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ef99447b750c@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:Graham Barham Wenatchee
@@ -757,7 +772,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:262049ffb86e@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270307T033000Z
 DTEND:20270307T053000Z
 SUMMARY:Dylan Scott @ Town Toyota Center
@@ -772,13 +787,13 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:5a64555dd623@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:Wenatchee Wild vs. Kelowna Rockets
-LOCATION:Town Toyota Center - Wenatchee\, Wenatchee
-DESCRIPTION:https://allevents.in/wenatchee/wenatchee-wild-vs-kelowna-rockets/210001250039235
-URL:https://allevents.in/wenatchee/wenatchee-wild-vs-kelowna-rockets/210001250039235
+LOCATION:Town Toyota Center\, Wenatchee
+DESCRIPTION:$22.00 \nhttps://allevents.in/wenatchee/wenatchee-wild-vs-kelowna-rockets/2300026835484204
+URL:https://allevents.in/wenatchee/wenatchee-wild-vs-kelowna-rockets/2300026835484204
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:Get tickets: Wenatchee Wild vs. Kelowna Rockets
@@ -787,7 +802,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:964348c3e4a2@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270313T030000Z
 DTEND:20270313T050000Z
 SUMMARY:Sleeping Lady Foundation’s Speaker Series: Tim Egan
@@ -802,7 +817,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b2f3e8e27c4d@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:Daddy Daughter Dance
@@ -817,7 +832,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:3a9039f90fc9@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Laugh Riot 2027 with Julie Scroggins and TBD
@@ -832,7 +847,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:09590787d113@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270325
 DTEND;VALUE=DATE:20270326
 SUMMARY:The Adventures of Tortoise and Hare: The Next Gen (Wenatchee\, WA)
@@ -847,7 +862,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:4ccde93f4fe0@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270402T020000Z
 DTEND:20270402T043000Z
 SUMMARY:Singer Songwriter Storyteller: April
@@ -862,7 +877,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ccef8203597d@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Yamato - The Drummers of Japan
@@ -877,7 +892,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:dc1eef85491f@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270402
 DTEND;VALUE=DATE:20270403
 SUMMARY:Yamato at Numerica Performing Arts Center
@@ -892,7 +907,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bef7ed5b406b@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270403T160000Z
 DTEND:20270403T210000Z
 SUMMARY:The Met Opera: Manon – Massenet
@@ -907,7 +922,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:33c331e6a978@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
 SUMMARY:ABBA Gold Tour with ABRA Cadabra in Wenatchee!
@@ -922,7 +937,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:717395f02739@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270409T020000Z
 DTEND:20270409T043000Z
 SUMMARY:Sleeping Lady Foundation’s Speaker Series: Danielle Feinberg
@@ -937,7 +952,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0b867d07bd37@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270415T023000Z
 DTEND:20270415T043000Z
 SUMMARY:Phat Cat Swinger @ Numerica Performing Arts Center
@@ -952,7 +967,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b09db0c3fbf2@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:2027 Justice Gala: Shine On
@@ -967,7 +982,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0f87bbd7452c@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:Concert IV: Max Richter - The New Four Seasons
@@ -982,7 +997,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b58bec46d6b9@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270419
 DTEND;VALUE=DATE:20270422
 SUMMARY:Mountain Works Conference & Tradeshow
@@ -997,7 +1012,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cabd19d9be7a@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270427T170000Z
 DTEND:20270427T210000Z
 SUMMARY:The Met Opera: Otello – Verdi
@@ -1012,7 +1027,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:d427aa8856c7@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270501
 DTEND;VALUE=DATE:20270502
 SUMMARY:Whisky Trail at the Appleairians 2027 Gala
@@ -1027,7 +1042,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f3df7304138f@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270507T020000Z
 DTEND:20270507T043000Z
 SUMMARY:Singer Songwriter Storyteller: May
@@ -1042,7 +1057,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7828dabb4752@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270508
 DTEND;VALUE=DATE:20270509
 SUMMARY:Traditional Maifest Celebration
@@ -1057,7 +1072,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:b9b3094ed53d@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
 SUMMARY:Traditional Maifest Celebration
@@ -1072,7 +1087,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ad0f14402154@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270514T020000Z
 DTEND:20270514T043000Z
 SUMMARY:Sleeping Lady Foundation’s Speaker Series: Anna Lappé
@@ -1087,7 +1102,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:cd13e0b13cff@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270521
 DTEND;VALUE=DATE:20270522
 SUMMARY:Heart By Heart Ft. Original Members of Heart - Steve Fossen & Michael Derosier
@@ -1102,7 +1117,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:1babc4d52339@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270522T023000Z
 DTEND:20270522T043000Z
 SUMMARY:Heart By Heart @ Numerica Performing Arts Center
@@ -1117,7 +1132,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:a8ce77f77120@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
 SUMMARY:Card Mania #03: Arena Show
@@ -1132,7 +1147,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:69fc0055039e@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270529T230500Z
 DTEND:20270530T010500Z
 SUMMARY:LN Box Event @ Gorge Amphitheatre
@@ -1147,7 +1162,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f1312d64651c@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270604T020000Z
 DTEND:20270604T043000Z
 SUMMARY:Singer Songwriter Storyteller: June
@@ -1162,7 +1177,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ca5390513097@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270605T160000Z
 DTEND:20270605T220000Z
 SUMMARY:The Met Opera: Parsifal – Wagner
@@ -1177,7 +1192,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:315fcb2f9dec@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270612T020000Z
 DTEND:20270612T040000Z
 SUMMARY:Treaty Oak Revival @ Gorge Amphitheatre
@@ -1192,7 +1207,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:f324ffb39dc9@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270612T020500Z
 DTEND:20270612T040500Z
 SUMMARY:LN Box Event @ Gorge Amphitheatre
@@ -1207,7 +1222,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:24c09cf00afb@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270624T190000Z
 DTEND:20270624T210000Z
 SUMMARY:Beyond Wonderland (Thursday Pass) 2027 @ Gorge Amphitheatre
@@ -1222,7 +1237,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ae80cbee2583@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270625T220000Z
 DTEND:20270626T000000Z
 SUMMARY:Beyond Wonderland (Friday Pass) 2027 @ Gorge Amphitheatre
@@ -1237,7 +1252,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bd2db59c75cd@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270717
 DTEND;VALUE=DATE:20270718
 SUMMARY:Stick Figure at Gorge Amphitheatre
@@ -1252,7 +1267,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:7657b55bf1fd@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270822T030000Z
 DTEND:20270822T050000Z
 SUMMARY:King Gizzard & The Lizard Wizard @ The Gorge Amphitheatre
@@ -1267,7 +1282,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:0ee73c773e66@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART;VALUE=DATE:20270902
 DTEND;VALUE=DATE:20270903
 SUMMARY:Roger Waters Legacy - A Pink Floyd Show at Town Toyota Center
@@ -1282,7 +1297,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:bcaaf8379ae6@wenatchee-activities
-DTSTAMP:20261221T211317Z
+DTSTAMP:20261222T193051Z
 DTSTART:20270903T030000Z
 DTEND:20270903T050000Z
 SUMMARY:Legacy: A Pink Floyd Show @ Town Toyota Center
